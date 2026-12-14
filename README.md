@@ -6,7 +6,7 @@ Ce dépôt ne contient que les installeurs : chaque version est dans l'onglet [R
 
 ---
 
-Ludothèque range ta collection de jeux vidéo comme une étagère de boîtes. Elle se remplit toute seule depuis tes comptes Steam, PlayStation et Nintendo, et tu peux aussi ajouter tes jeux à la main. Tout reste sur ton PC : il n'y a ni compte à créer ni abonnement.
+Ludothèque range ta collection de jeux vidéo comme une étagère de boîtes. Elle se remplit toute seule depuis tes comptes Steam, PlayStation, Nintendo et Xbox, et tu peux aussi ajouter tes jeux à la main. Tout reste sur ton PC : il n'y a ni compte à créer ni abonnement.
 
 ## 1. Installer
 
@@ -35,6 +35,8 @@ Clique sur **« Se connecter à PlayStation »**. Une fenêtre du site officiel 
 
 La connexion dure environ **deux mois**. Ensuite, la synchro te demande de te reconnecter : clique simplement sur « Se reconnecter ».
 
+**En option, dates et prix d'achat** : Sony ne les donne pas à l'appli. Demande-lui une copie de tes données personnelles (demande d'accès aux données, sur le site PlayStation). Quelques jours plus tard, tu reçois un fichier **DataReport-….zip**. Dans la carte PlayStation, clique sur **« Importer l'export Sony »** et choisis ce fichier. Chaque jeu acheté sur le Store reçoit alors sa vraie date et le prix payé (0 € pour un jeu PS Plus). Les jeux en boîte ne sont pas touchés.
+
 ### Nintendo
 
 Clique sur **« Se connecter à Nintendo »**. Une fenêtre du site officiel de Nintendo s'ouvre : connecte-toi comme d'habitude : e-mail et mot de passe Nintendo, ou « Se connecter avec Google / Apple » si c'est ainsi que tu as créé ton compte. Une fois connecté, la fenêtre se ferme et tes jeux Switch et Switch 2 sont importés.
@@ -43,6 +45,12 @@ Il arrive qu'une fenêtre **« Sécurité Windows »** te propose une clé d'acc
 
 La liste Nintendo est lue au moment de la connexion. Après de nouveaux achats, clique sur **« Mettre à jour »**.
 
+### Xbox
+
+Clique sur **« Se connecter à Xbox »**. L'appli affiche un code à 8 lettres. Ouvre **microsoft.com/link** dans ton navigateur, tape ce code, connecte-toi avec ton compte Microsoft (celui de ta Xbox) et accepte l'accès demandé par « Ludothèque ». L'appli le détecte toute seule et importe tes jeux.
+
+Microsoft ne donne que les jeux **lancés au moins une fois** (Xbox Series, Xbox One, Xbox 360, PC via l'appli Xbox), avec ton gamerscore et ton temps de jeu. Il ne donne ni la date ni le prix d'achat, et ne fait pas la différence entre un jeu acheté et un jeu Game Pass : masque ou corrige ces jeux dans leur fiche. La connexion se renouvelle toute seule à chaque synchro.
+
 > **Ton mot de passe ne passe jamais par l'appli.** Tu le tapes directement sur le site officiel (Sony, Nintendo ou Steam, ou Google / Apple pour Nintendo), dans une fenêtre qui ne peut afficher que ces sites. L'appli garde seulement le « jeton » de connexion que le site lui donne, comme le ferait ton navigateur.
 
 ## 3. Au quotidien
@@ -50,8 +58,11 @@ La liste Nintendo est lue au moment de la connexion. Après de nouveaux achats, 
 - **Synchroniser** (en haut à droite) : relit tes comptes pour ajouter tes nouveaux jeux. Un bandeau montre l'avancement ; la première synchro peut prendre quelques minutes.
 - **+ Ajouter un jeu** : pour un jeu en boîte ou d'une autre plateforme. Tape le titre, choisis le jeu dans la liste : la jaquette est ajoutée automatiquement.
 - Clique sur un jeu pour ouvrir sa fiche : statut (à faire, en cours, terminé…), note, prix, prêt à un ami…
+- Sous la jaquette, la fiche liste les **extensions** (DLC) achetées sur le PlayStation Store ou Steam. Passe la souris sur l'une d'elles pour voir sa date et son prix. Pour un jeu en boîte, Nintendo ou Xbox, ajoute-les avec **« + Ajouter une extension »**.
 - **Planning** : les jeux que tu veux acheter, avec leur date de sortie et leurs prix.
-- **Stats** : ta collection en chiffres.
+- **Stats** : ta collection en chiffres. L'onglet **« Bilan de l'année »** montre, année par année, les jeux que tu as commencés, terminés ou abandonnés, tes achats et tes heures de jeu.
+- Dans la fiche, **« Commencé le »** et **« Terminé le »** se remplissent quand tu changes le statut. Les dates marquées « estimée » viennent de tes sessions de jeu ou de la date d'achat : corrige-les si besoin.
+- Pour les jeux Nintendo et ceux ajoutés à la main, Nintendo ne donne ni le temps de jeu ni la dernière partie : renseigne-les dans la fiche. Les heures comptent alors dans le bilan de l'année.
 
 ## 4. Tes données
 
