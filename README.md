@@ -4,9 +4,9 @@
 
 Ce dépôt ne contient que les installeurs : chaque version est dans l'onglet [Releases](https://github.com/Magnarus/ludotheque-releases/releases).
 
-[![Aperçu de la Ludothèque : clique pour voir la vidéo](demo/apercu.jpg)](demo/ludotheque-demo.mp4)
+![Démo de la Ludothèque : étagère, fiche d'un jeu, planning, statistiques et bilan de l'année](demo/apercu.webp)
 
-*Clique sur l'image pour voir la démo en vidéo (36 s, avec une collection fictive) : étagère, fiche d'un jeu, planning, statistiques et bilan de l'année.*
+*Démo de 36 s avec une collection fictive. [Version vidéo en meilleure qualité (MP4, 8 Mo)](https://github.com/Magnarus/ludotheque-releases/raw/main/demo/ludotheque-demo.mp4).*
 
 ---
 
