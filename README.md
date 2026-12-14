@@ -4,6 +4,10 @@
 
 Ce dépôt ne contient que les installeurs : chaque version est dans l'onglet [Releases](https://github.com/Magnarus/ludotheque-releases/releases).
 
+[![Aperçu de la Ludothèque : clique pour voir la vidéo](demo/apercu.jpg)](demo/ludotheque-demo.mp4)
+
+*Clique sur l'image pour voir la démo en vidéo (36 s, avec une collection fictive) : étagère, fiche d'un jeu, planning, statistiques et bilan de l'année.*
+
 ---
 
 Ludothèque range ta collection de jeux vidéo comme une étagère de boîtes. Elle se remplit toute seule depuis tes comptes Steam, PlayStation, Nintendo et Xbox, et tu peux aussi ajouter tes jeux à la main. Tout reste sur ton PC : il n'y a ni compte à créer ni abonnement.
